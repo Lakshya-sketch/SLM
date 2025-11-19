@@ -1,4 +1,6 @@
 *.json filter=lfs diff=lfs merge=lfs -text
+Data/*.jsonl filter=lfs diff=lfs merge=lfs -text
+Data/*.json filter=lfs diff=lfs merge=lfs -text
 Data/PythonCode.jsonl filter=lfs diff=lfs merge=lfs -text
 Data/BatchedEncodedTrain_InputTarget.json filter=lfs diff=lfs merge=lfs -text
 Data/BatchedEncoded.json filter=lfs diff=lfs merge=lfs -text
